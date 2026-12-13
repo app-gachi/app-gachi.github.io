@@ -35,7 +35,7 @@ $('home').href=base;$('home').textContent=T.home;
 if(m){var code=m[1].toUpperCase();
 $('title').textContent=T.inviteTitle;$('text').textContent=T.inviteText;$('noapp').textContent=T.inviteNoApp;
 var open=$('open');open.textContent=T.inviteOpen;open.style.display='inline-block';
-open.href=/Android/i.test(navigator.userAgent)?'intent://invite/'+code+'#Intent;scheme=gachi;package=com.gachi.app;end':'gachi://invite/'+code;
+open.href=/Android/i.test(navigator.userAgent)?'intent://invite/'+code+'#Intent;scheme=gachi;package=gachi.app;end':'gachi://invite/'+code;
 }else{$('title').textContent=T.notFound;}$('logo').href=base;</script>
 </body>
 </html>
